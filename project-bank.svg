@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="380" rx="16" fill="url(#bg)" />
+  
+  <!-- Subtle Grid -->
+  <path d="M 0 60 H 600 M 0 120 H 600 M 0 180 H 600 M 0 240 H 600 M 0 300 H 600" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+  <path d="M 60 0 V 380 M 120 0 V 380 M 180 0 V 380 M 240 0 V 380 M 300 0 V 380 M 360 0 V 380 M 420 0 V 380 M 480 0 V 380 M 540 0 V 380" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+
+  <!-- Code Terminal Window Mockup -->
+  <g transform="translate(40, 35)">
+    <!-- Window Bar -->
+    <rect width="520" height="310" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1" />
+    <rect width="520" height="36" rx="12" fill="#1e293b" />
+    <path d="M 0 26 H 520 V 36 H 0 Z" fill="#1e293b" />
+    
+    <!-- Dots -->
+    <circle cx="20" cy="18" r="5" fill="#ef4444" />
+    <circle cx="36" cy="18" r="5" fill="#f59e0b" />
+    <circle cx="52" cy="18" r="5" fill="#10b981" />
+    <text x="260" y="22" font-family="'Courier New', monospace" font-size="12" fill="#94a3b8" text-anchor="middle">bank_system.py — SecureBank Core</text>
+
+    <!-- Content / Terminal Screen -->
+    <!-- Bank Card Graphical Element -->
+    <g transform="translate(30, 60)">
+      <rect width="220" height="135" rx="10" fill="url(#cardGrad)" stroke="url(#accent)" stroke-width="1.5" />
+      <circle cx="190" cy="30" r="14" fill="#6366f1" opacity="0.6" />
+      <circle cx="175" cy="30" r="14" fill="#06b6d4" opacity="0.6" />
+      <rect x="25" y="25" width="35" height="24" rx="4" fill="#fbbf24" opacity="0.8" />
+      <text x="25" y="85" font-family="monospace" font-size="14" fill="#e2e8f0" letter-spacing="2">****  ****  8492</text>
+      <text x="25" y="112" font-family="sans-serif" font-size="11" fill="#94a3b8">HOLDER: P. NAGARAJU</text>
+      <text x="160" y="112" font-family="sans-serif" font-size="10" fill="#38bdf8">VALID: 12/28</text>
+    </g>
+
+    <!-- Code Display on Right -->
+    <g transform="translate(275, 55)">
+      <rect width="215" height="225" rx="8" fill="#030712" stroke="#1f2937" stroke-width="1" />
+      <text x="15" y="30" font-family="Consolas, monospace" font-size="11" fill="#a855f7">class <tspan fill="#38bdf8">BankAccount</tspan>:</text>
+      <text x="30" y="52" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">def __init__(self, acc, bal):</text>
+      <text x="45" y="74" font-family="Consolas, monospace" font-size="11" fill="#cbd5e1">self.account = acc</text>
+      <text x="45" y="96" font-family="Consolas, monospace" font-size="11" fill="#cbd5e1">self.balance = bal</text>
+      <text x="30" y="124" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">def deposit(self, amt):</text>
+      <text x="45" y="146" font-family="Consolas, monospace" font-size="11" fill="#10b981">self.balance += amt</text>
+      <text x="45" y="168" font-family="Consolas, monospace" font-size="11" fill="#fbbf24">return "Txn Success"</text>
+      <text x="15" y="196" font-family="Consolas, monospace" font-size="11" fill="#64748b"># Security &amp; Logging Active</text>
+    </g>
+
+    <!-- Bottom Stat Bar -->
+    <g transform="translate(30, 215)">
+      <rect width="220" height="65" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1" />
+      <text x="15" y="25" font-family="sans-serif" font-size="11" fill="#94a3b8">Total Transactions</text>
+      <text x="15" y="48" font-family="sans-serif" font-size="18" font-weight="700" fill="#10b981">₹ 2,45,000.00</text>
+      <circle cx="190" cy="35" r="14" fill="#10b981" opacity="0.15" />
+      <path d="M 185 35 L 189 39 L 196 30" stroke="#10b981" stroke-width="2" fill="none" />
+    </g>
+  </g>
+</svg>
